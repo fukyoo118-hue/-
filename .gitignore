@@ -1,0 +1,46 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Build output
+dist/
+dist-portable/
+release/
+build/
+
+# Logs
+logs/
+*.log
+pids/
+*.pid
+*.seed
+
+# Env files
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Electron
+*.asar
+
+# Misc
+*.zip
+*.tar.gz
+*.pem
+
+# Ignore generated players.json if you regenerate it locally
+renderer/players.json
